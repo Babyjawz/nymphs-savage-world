@@ -23,7 +23,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Babyjawz/nymphs-savage-world/main/.github/assets/wabbalogo.webp",
       "readme": "https://github.com/Babyjawz/nymphs-savage-world/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/Nymphs.wabbajack_c5502072-c959-4b3d-97f6-873e7c46f9a6",
+      "download": "https://authored-files.wabbajack.org/Nymphs%20Savage%20World.wabbajack_13a921c0-c05a-45de-b607-36832c095ebe",
       "machineURL": "Nymphs_Savage_World",
       "discordURL": "https://discord.gg/ezJVqBJvVj",
       "websiteURL": "",
@@ -35,17 +35,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "Oy/49cO2JEQ=",
-      "Size": 1698444260,
-      "NumberOfArchives": 1869,
-      "SizeOfArchives": 172269471408,
-      "NumberOfInstalledFiles": 400954,
-      "SizeOfInstalledFiles": 339171820669,
-      "TotalSize": 511441292077
+      "Hash": "2kPTWDn+V4o=",
+      "Size": 624648696,
+      "NumberOfArchives": 2149,
+      "SizeOfArchives": 220030377890,
+      "NumberOfInstalledFiles": 470215,
+      "SizeOfInstalledFiles": 368425507111,
+      "TotalSize": 588455885001
     },
-    "version": "1.1.5",
+    "version": "2.0.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-10-18T16:39:37.5617489Z",
+    "dateUpdated": "2026-12-31T06:02:53.0000000Z",
     "repositoryName": ""
   }
 ]
